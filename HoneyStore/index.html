@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HoneyStore - Productos naturales elaborados a partir de la miel y sus derivados."
+    />
+    <title>HoneyStore | Dulzura natural</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="/" aria-label="Ir al inicio">
+        <span class="brand__mark" aria-hidden="true">H</span>
+        <span>HoneyStore</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegacion principal">
+        <a class="nav__link nav__link--active" href="#inicio">Inicio</a>
+        <a class="nav__link" href="#productos">Productos</a>
+        <a class="nav__link" href="#nosotros">Nosotros</a>
+      </nav>
+
+      <button class="cart-button" type="button" aria-label="Ver carrito">
+        <span aria-hidden="true">&#128722;</span>
+        <span id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__content">
+          <p class="eyebrow">De la colmena a tu hogar</p>
+          <h1>Dulzura natural,<br /><em>hecha con paciencia.</em></h1>
+          <p class="hero__text">
+            Descubre miel pura y productos apicolas seleccionados con cuidado,
+            responsables con las abejas y llenos de sabor.
+          </p>
+          <a class="button" href="#productos">Ver productos</a>
+        </div>
+
+        <div class="hero__visual" aria-label="Tarro de miel natural">
+          <div class="sun"></div>
+          <div class="honeycomb honeycomb--left"></div>
+          <div class="honeycomb honeycomb--right"></div>
+          <div class="jar">
+            <div class="jar__lid"></div>
+            <div class="jar__body">
+              <span class="jar__drop"></span>
+              <strong>HoneyStore</strong>
+              <small>Miel pura</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="products-section" id="productos">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Nuestra seleccion</p>
+            <h2>Productos destacados</h2>
+          </div>
+          <p id="products-status" class="status" role="status">Cargando productos...</p>
+        </div>
+        <div id="products-grid" class="products-grid"></div>
+      </section>
+
+      <section class="about" id="nosotros">
+        <p class="eyebrow">Desde la colmena</p>
+        <h2>Calidad natural en cada producto</h2>
+        <p>
+          Trabajamos con miel, polen, propoleo y cera de abeja cuidadosamente
+          seleccionados para ofrecer bienestar y sabor autenticos.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand brand--footer" href="/" aria-label="Ir al inicio">
+        <span class="brand__mark" aria-hidden="true">H</span>
+        <span>HoneyStore</span>
+      </a>
+      <p>&copy; <span id="year"></span> HoneyStore</p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
