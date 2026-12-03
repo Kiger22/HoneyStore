@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Miel pura y productos de la colmena, seleccionados con cuidado."
+    />
+    <meta name="theme-color" content="#f7f6f1" />
+    <title>HoneyStore — De la colmena a tu hogar</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="HoneyStore, inicio">
+        <span class="brand__mark" aria-hidden="true">h</span>
+        <span>honey<span class="brand__light">store</span></span>
+      </a>
+
+      <nav class="navigation" aria-label="Navegación principal">
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nuestra esencia</a>
+      </nav>
+
+      <button class="cart-button" id="cart-open" type="button" aria-label="Abrir cesta, 0 productos">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6" />
+          <circle cx="10" cy="20" r="1" />
+          <circle cx="18" cy="20" r="1" />
+        </svg>
+        <span class="cart-button__label">Cesta</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__copy">
+          <p class="eyebrow"><span></span> Hecho con calma, desde 1998</p>
+          <h1>Lo bueno de<br />la colmena.</h1>
+          <p class="hero__text">
+            Miel pura y pequeños tesoros naturales, recogidos con respeto y
+            preparados para disfrutar cada día.
+          </p>
+          <a class="button button--dark" href="#productos">
+            Descubrir productos <span aria-hidden="true">→</span>
+          </a>
+          <div class="hero__note">
+            <span class="hero__note-icon" aria-hidden="true">✳</span>
+            <span>Origen cuidado. Sabor auténtico.</span>
+          </div>
+        </div>
+
+        <div class="hero-art" role="img" aria-label="Ilustración de un tarro de miel">
+          <div class="hero-art__sun"></div>
+          <div class="hero-art__leaf hero-art__leaf--one"></div>
+          <div class="hero-art__leaf hero-art__leaf--two"></div>
+          <div class="honey-jar">
+            <div class="honey-jar__lid"></div>
+            <div class="honey-jar__neck"></div>
+            <div class="honey-jar__glass">
+              <span class="honey-jar__shine"></span>
+              <span class="honey-jar__drop" aria-hidden="true">✳</span>
+              <span class="honey-jar__name">HONEY<br />STORE</span>
+              <span class="honey-jar__caption">MIEL DE FLORES</span>
+            </div>
+          </div>
+          <span class="hero-art__tag">100% natural</span>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Lo que nos define">
+        <p><span aria-hidden="true">✳</span> Ingredientes naturales</p>
+        <p><span aria-hidden="true">⌁</span> Cosecha responsable</p>
+        <p><span aria-hidden="true">♡</span> Hecho para compartir</p>
+      </section>
+
+      <section class="products-section" id="productos">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Una selección de la colmena</p>
+            <h2>Favoritos naturales</h2>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8" />
+              <path d="m16 16 4.5 4.5" />
+            </svg>
+            <input id="product-search" type="search" placeholder="Buscar producto" autocomplete="off" />
+          </label>
+        </div>
+        <p class="products-status" id="products-status" role="status" aria-live="polite">
+          Cargando productos…
+        </p>
+        <div class="products-grid" id="products-grid"></div>
+      </section>
+
+      <section class="about" id="nosotros">
+        <span class="about__ornament" aria-hidden="true">✳</span>
+        <p class="eyebrow">Nuestra esencia</p>
+        <h2>De la colmena,<br />con todo el cuidado.</h2>
+        <p>
+          Creemos en hacer las cosas bien y sin prisa. Elegimos productos
+          apícolas de calidad, respetando el ritmo de las abejas y el valor de
+          cada cosecha.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand--footer" href="#inicio">
+        <span class="brand__mark" aria-hidden="true">h</span>
+        <span>honey<span class="brand__light">store</span></span>
+      </a>
+      <p>Un poco de naturaleza, cada día.</p>
+      <span>© <span id="year"></span> HoneyStore</span>
+    </footer>
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-dialog__header">
+        <div>
+          <p class="eyebrow">Tu selección</p>
+          <h2 id="cart-title">Tu cesta</h2>
+        </div>
+        <button class="icon-button" id="cart-close" type="button" aria-label="Cerrar cesta">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-summary">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">0,00 €</strong>
+      </div>
+      <p class="cart-dialog__note">Los gastos de envío se calculan al finalizar la compra.</p>
+    </dialog>
+  </body>
+</html>

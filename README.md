@@ -138,3 +138,15 @@ Este proyecto está bajo la Licencia (Tu Licencia) - mira el archivo [LICENSE.md
 ---
 
 ### ⌨️ por [kiger22](https://github.com/Kiger22) 
+
+## Frontend
+
+El proyecto está separado en dos carpetas:
+
+- `HoneyStore/`: API con Express y MongoDB.
+- `HoneyStore-Front/`: interfaz estática en HTML, CSS y JavaScript puro.
+
+Para iniciar la API, configura `HoneyStore/.env` y ejecuta `npm run dev` desde
+`HoneyStore/`. Para ver la interfaz, abre `HoneyStore-Front/index.html` con
+Live Server en el puerto `5500`. El frontend consulta el API en
+`http://localhost:3000` y el backend permite esos orígenes locales mediante CORS.

@@ -1,9 +1,10 @@
 
 require("dotenv").config();
 const express = require("express");
+const cors = require("cors");
 const app = express();
 
-PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3000;
 
 const { connectDB } = require("./src/config/db");
 const productRoutes = require("./src/api/routes/Products.routes");
@@ -14,7 +15,9 @@ connectDB();
 const router = express.Router();
 
 app.use(express.json());
-app.use(express.static("public"));
+app.use(cors({
+  origin: ["http://localhost:5500", "http://127.0.0.1:5500"]
+}));
 app.use("/", router);
 
 // Routes
@@ -32,6 +35,6 @@ app.use((error, req, res, next) => {
   return res.status(error.status || 500).json(error.message || "Unexpected error");
 });
 
-app.listen(3000, () => {
+app.listen(PORT, () => {
   console.log(`Server running in http://localhost:${PORT}`);
 });
